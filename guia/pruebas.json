@@ -1,0 +1,162 @@
+[
+  {
+    "carpeta": "MARQUEZ_ANCASI_ALAN_IVAN",
+    "nombre": "Marquez Ancasi Alan Ivan",
+    "modulo": "Inicio de sesion (Administracion de Usuarios)",
+    "pruebas": [
+      {
+        "archivo": "IrAInicioDeSesionTest",
+        "tc": "TC-024",
+        "req": "Se muestra la pantalla con el titulo Iniciar Sesion"
+      },
+      {
+        "archivo": "LoginEstudianteTest",
+        "tc": "TC-001",
+        "req": "Se entra al sistema y se muestra la pantalla Muro de Eventos"
+      },
+      {
+        "archivo": "MenuDelEstudianteTest",
+        "tc": "TC-001",
+        "req": "En el menu se muestra la opcion Mi Perfil"
+      },
+      {
+        "archivo": "LoginCorreoNoRegistradoTest",
+        "tc": "TC-004",
+        "req": "No se entra al sistema"
+      },
+      {
+        "archivo": "LoginCorreoMalEscritoTest",
+        "tc": "TC-005",
+        "req": "Se muestra el mensaje Formato de correo invalido"
+      }
+    ]
+  },
+  {
+    "carpeta": "MENCHACA_RIVERO_LUIS_ANDRES",
+    "nombre": "Menchaca Rivero Luis Andres",
+    "modulo": "Administracion de Eventos",
+    "pruebas": [
+      {
+        "archivo": "VerEventosEnInicioTest",
+        "tc": "TC-023",
+        "req": "Se muestra la seccion Eventos en la UCB"
+      },
+      {
+        "archivo": "VerMuroDeEventosTest",
+        "tc": "TC-076",
+        "req": "Se muestra al menos un evento en el muro"
+      },
+      {
+        "archivo": "BuscarEventoPorNombreTest",
+        "tc": "TC-078",
+        "req": "El evento buscado se muestra en los resultados"
+      },
+      {
+        "archivo": "VerDetalleDeEventoTest",
+        "tc": "TC-079",
+        "req": "Se abre el detalle del evento con su nombre"
+      },
+      {
+        "archivo": "AvanzarMesDelCalendarioTest",
+        "tc": "TC-095",
+        "req": "El calendario muestra un mes diferente"
+      }
+    ]
+  },
+  {
+    "carpeta": "NOA_VARGAS_YUDITH",
+    "nombre": "Noa Vargas Yudith",
+    "modulo": "Administracion de Sugerencias y Reclamos (Reclamos)",
+    "pruebas": [
+      {
+        "archivo": "VerMisReclamosTest",
+        "tc": "TC-115",
+        "req": "Se muestra la pantalla Mis Reclamos"
+      },
+      {
+        "archivo": "AbrirFormularioDeReclamoTest",
+        "tc": "TC-109",
+        "req": "Se abre la ventana Nuevo Reclamo"
+      },
+      {
+        "archivo": "NoEnviarReclamoSinTituloTest",
+        "tc": "TC-110",
+        "req": "El boton para enviar el reclamo esta deshabilitado"
+      },
+      {
+        "archivo": "EstudianteSinReclamosTest",
+        "tc": "TC-115",
+        "req": "Se muestra el mensaje No tienes reclamos registrados aun"
+      },
+      {
+        "archivo": "VerTotalDeReclamosTest",
+        "tc": "TC-115",
+        "req": "Se muestra el resumen Total Reclamos"
+      }
+    ]
+  },
+  {
+    "carpeta": "SEVERICH_ARAMAYO_AXL_KEVIN",
+    "nombre": "Severich Aramayo Axl Kevin",
+    "modulo": "Administracion de Noticias y Comunicados",
+    "pruebas": [
+      {
+        "archivo": "VerNoticiasEnInicioTest",
+        "tc": "TC-023",
+        "req": "Se muestra la seccion Noticias de la UCB"
+      },
+      {
+        "archivo": "VerMuroDeNoticiasTest",
+        "tc": "TC-061",
+        "req": "Se muestra la pantalla Muro de Noticias"
+      },
+      {
+        "archivo": "BuscarNoticiaPorPalabraTest",
+        "tc": "TC-062",
+        "req": "La noticia buscada se muestra en los resultados"
+      },
+      {
+        "archivo": "BuscarNoticiaQueNoExisteTest",
+        "tc": "TC-062",
+        "req": "Se muestra el mensaje Sin resultados"
+      },
+      {
+        "archivo": "VerMisFavoritosTest",
+        "tc": "TC-064",
+        "req": "Se muestra la pantalla Mis Favoritos"
+      }
+    ]
+  },
+  {
+    "carpeta": "TORREZ_CALLE_ALVARO_ARIEL",
+    "nombre": "Torrez Calle Alvaro Ariel",
+    "modulo": "Administracion de Sugerencias y Reclamos (Sugerencias)",
+    "pruebas": [
+      {
+        "archivo": "VerFormularioDeSugerenciaTest",
+        "tc": "TC-101",
+        "req": "Se muestra el formulario Enviar sugerencia"
+      },
+      {
+        "archivo": "EnviarSugerenciaTest",
+        "tc": "TC-101",
+        "req": "Se muestra la ventana Sugerencia enviada"
+      },
+      {
+        "archivo": "NoEnviarSugerenciaSinTextoTest",
+        "tc": "TC-102",
+        "req": "El boton Enviar esta deshabilitado"
+      },
+      {
+        "archivo": "VerHistorialDeSugerenciasTest",
+        "tc": "TC-103",
+        "req": "Se muestra la seccion Mis sugerencias enviadas"
+      },
+      {
+        "archivo": "VerMiPerfilTest",
+        "tc": "TC-026",
+        "req": "Se muestra el nombre del estudiante en su perfil"
+      }
+    ]
+  }
+]
